@@ -1,0 +1,37 @@
+# FastAPI and server
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.9
+
+# Database
+sqlalchemy>=2.0.25
+psycopg2-binary>=2.9.9
+alembic>=1.13.1
+
+# Validation and settings
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+email-validator>=2.1.0
+
+# Authentication
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+bcrypt==4.1.2
+
+# HTTP client
+httpx>=0.27.0
+
+# NLP
+# Force newer spacy and typing extensions for Python 3.12 support
+spacy>=3.7.4
+typing-extensions>=4.10.0
+nltk>=3.8.1
+scikit-learn>=1.4.0
+
+# Redis (optional caching)
+redis>=5.0.1
+
+# Utilities
+python-dotenv>=1.0.0
+pypdf>=4.0.0
+python-docx>=1.1.0
